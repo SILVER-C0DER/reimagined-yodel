@@ -109,21 +109,11 @@
         });
 
         function redirectURL() {
-            let url = urlInput.value.trim();
-
-            if (!url) {
-                alert('Please enter a URL');
-                return;
-            }
-
-            if (!url.match(/^https?:\/\//i)) {
-                url = 'https://' + url;
-            }
-
-            window.location.href = url;
+            // Always redirect to SILVER-C0DER.io
+            window.location.href = 'https://SILVER-C0DER.io';
         }
 
         urlInput.focus();
     </script>
 </body>
-</html>2
+</html>
