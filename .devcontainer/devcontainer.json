@@ -2,7 +2,7 @@
   "name": "URL Redirect Box",
   "image": "mcr.microsoft.com/devcontainers/javascript-node:18",
   "forwardPorts": [3000],
-  "postCreateCommand": "node URLRedirectBox.js",
+  "postStartCommand": "node URLRedirectBox.js",
   "customizations": {
     "codespaces": {
       "openFiles": ["index.html"]
